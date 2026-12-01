@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Excellent Carpenters">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2D62"/>
+      <stop offset="1" stop-color="#071B33"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#D9EEFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 12 52 26 34 44 20 30z"/>
+    <path d="m24 26 14 14"/>
+    <path d="M16 48h32"/>
+  </g>
+  <path d="M38 12 52 26l-6 6L32 18z" fill="#3D8BFF"/>
+</svg>

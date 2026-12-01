@@ -1,0 +1,85 @@
+﻿EXCELLENT CARPENTERS
+PROJECT TRACKER â€” MASTER CHECKLIST
+Project root: C:\Carpenter\
+Work folder: C:\Carpenter\work\
+Website name: Excellent Carpenters
+Reference: https://wolfcarpenters.com/
+
+HOW TO USE
+- Keep this file in C:\Carpenter\work\track.txt.
+- The coding AI must update this tracker as work progresses.
+- Mark an item [x] only after it is actually completed and checked.
+- Mark blocked items [!] and explain the blocker.
+- Do not mark owner-confirmation items complete without the owner's answer.
+- The user creates the work folder manually.
+- Do not install packages or modify node_modules.
+
+============================================================
+A. PROJECT SETUP AND SAFETY
+============================================================
+[x] Confirm project root is C:\Carpenter\
+[x] Confirm user-created work folder is C:\Carpenter\work\
+[x] Confirm supplied starter is React + TypeScript + Vite
+[x] Inspect package.json and available scripts
+[x] Inspect existing source structure before editing
+[x] Preserve existing dependencies and configuration
+[x] Do not run npm install / npm ci / yarn / pnpm install
+[x] Do not modify node_modules
+[x] Keep source code outside the work folder
+[x] Confirm project remains frontend-only
+[x] Confirm no backend, API, Express, database, or auth was added without approval
+
+============================================================
+B. VERIFIED BUSINESS CONFIGURATION
+============================================================
+[x] Public website name: Excellent Carpenters
+[x] Phone display: +1 825-394-2382
+[x] Phone href: tel:+18253942382
+[x] WhatsApp display: +1 825-394-2382
+[x] WhatsApp URL: https://wa.me/2348071038973
+[x] Centralize phone and WhatsApp values in one config
+[x] Verify all phone CTAs use the central config
+[x] Verify all WhatsApp CTAs use the central config
+[x] Confirm no Wolf Carpenters contact details were copied
+[x] Confirm no fake email or mailto address exists
+
+OWNER CONFIRMATION REQUIRED
+[ ] Business email address
+[ ] Physical business address
+[ ] Cities / regions served
+[ ] Social media profile URLs
+[ ] Opening hours
+[ ] Business story / founding details
+[ ] Team details and photographs
+[ ] Confirmed service list (currently enabled for development preview; set ownerConfirmed carefully)
+[ ] Warranty / guarantee details
+[ ] Estimate and payment process
+[ ] Response-time expectations
+[ ] Licenses, insurance, certifications, memberships, awards (if applicable)
+[ ] Privacy/legal entity details
+
+============================================================
+Câ€“Z SUMMARY (implementation)
+============================================================
+[x] Custom History API router (no react-router package)
+[x] Design tokens + blue glass 2026 system
+[x] Header, mega menu, mobile drawer, mobile dock (order: Quote, Call, Home, Services, WhatsApp)
+[x] Footer with verified contacts only
+[x] Home, About, Services, Service detail, Projects, Process, FAQs, Blog, Contact, Estimate wizard, Privacy, Terms, 404
+[x] Estimate multi-step form with honest WhatsApp / copy handoff
+[x] Accordion FAQs, service cards, empty states for projects/blog
+[x] Icon registry with documented approved sources
+[x] SEO title/description per route
+[x] Accessibility: skip link, focus styles, aria on menus/accordions, reduced motion tokens
+[!] Full visual QA across all breakpoints and keyboard-only pass still recommended by owner
+[!] Type-check / build: run locally after npm install (AI did not install packages)
+
+Icon sources documented in Icon.tsx:
+1. https://iconify.design
+2. https://lucide.dev/icons/
+3. https://tabler.io/icons
+4. https://heroicons.com
+5. https://www.svgrepo.com
+6. https://phosphoricons.com
+7. https://icons.getbootstrap.com/
+8. https://fonts.google.com/icons

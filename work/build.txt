@@ -1,0 +1,972 @@
+﻿EXCELLENT CARPENTERS
+MASTER WEBSITE BUILD PROMPT
+Project root: C:\Carpenter\
+Permanent work folder: C:\Carpenter\work\
+Public website name: Excellent Carpenters
+Reference architecture: https://wolfcarpenters.com/
+Design direction: premium 2026 blue / deep-blue / light-blue all-glass visual system
+
+============================================================
+0. ROLE AND DELIVERY EXPECTATION
+============================================================
+
+You are the lead product designer, UX architect, senior React/TypeScript frontend engineer, accessibility specialist, SEO specialist, and QA engineer. Build a complete, polished, production-minded FRONTEND website for Excellent Carpenters.
+
+This is a substantial multi-page business website, not a one-page mock-up. Deliver a cohesive experience with meaningful page content, working navigation, reusable components, responsive layouts, accessible interactions, realistic frontend behavior, and thorough quality checks.
+
+Do not stop after creating a homepage or a visual prototype. Implement the full route architecture, page templates, content structure, design system, navigation, forms, galleries, and supporting pages described below.
+
+The reference website is for information architecture and feature inspiration only. Do not copy its company identity, text, branding, photographs, reviews, claims, or contact details. Create an original Excellent Carpenters experience.
+
+============================================================
+1. PROJECT LOCATION AND TECHNICAL RULES
+============================================================
+
+Project root:
+C:\Carpenter\
+
+Work folder:
+C:\Carpenter\work\
+
+The user manually creates the work folder and places build.txt and track.txt there. Do not assume the work folder exists before the user creates it.
+
+Use the supplied standard Vite starter template:
+- React
+- TypeScript
+- Vite
+
+Important restrictions:
+- Do not run npm install, npm ci, yarn install, pnpm install, or any package installation command.
+- Do not modify, delete, replace, or regenerate node_modules.
+- Do not change package dependencies unless a dependency is already present and demonstrably necessary.
+- Inspect the supplied package.json and use its existing scripts and installed dependencies.
+- Do not introduce Express, a backend, a database, server APIs, authentication services, or cloud services. This project is frontend-only unless the owner separately authorizes a backend.
+- Do not move the project source into C:\Carpenter\work\. The work folder is only for project instructions and tracking documents.
+- Keep source code in the normal Vite project structure.
+- Do not claim that a form was sent, stored, or delivered to the business unless a real integration exists.
+- If a required feature cannot be implemented with the existing frontend stack, implement a clear, honest frontend fallback and record the limitation.
+
+Before changing files, inspect the existing starter structure. Preserve useful starter configuration. Avoid unnecessary rewrites.
+
+============================================================
+2. BUSINESS IDENTITY AND VERIFIED CONTACT CONFIGURATION
+============================================================
+
+Public website name:
+Excellent Carpenters
+
+Phone number:
++1 825-394-2382
+
+Phone link:
+tel:+18253942382
+
+WhatsApp number:
++1 825-394-2382
+
+WhatsApp link:
+https://wa.me/2348071038973
+
+The same number is used for phone calls and WhatsApp. Store contact values in one central configuration file so they can be updated once.
+
+Suggested configuration:
+- businessName: "Excellent Carpenters"
+- phoneDisplay: "+1 825-394-2382"
+- phoneHref: "tel:+18253942382"
+- whatsappDisplay: "+1 825-394-2382"
+- whatsappHref: "https://wa.me/2348071038973"
+
+Do not invent or infer:
+- Business email address
+- Physical business address
+- Service-area cities, counties, states, or regions
+- Social media profile URLs
+- Opening hours
+- Years in business
+- Number of completed projects
+- Employee or team identities
+- Licenses, certifications, insurance, memberships, or awards
+- Customer ratings, review counts, testimonials, or Google reviews
+- Guarantees, warranties, response-time promises, or emergency availability
+- Pricing, financing, payment plans, or free-estimate claims unless owner confirms them
+- Specific project results, client names, or case-study facts
+
+For missing information, use clearly labelled content placeholders and add owner-confirmation tasks to track.txt. Do not display fake email addresses or fake social links. If email is not confirmed, do not create a mailto link. Do not copy any contact information from Wolf Carpenters.
+
+============================================================
+3. REFERENCE WEBSITE: ARCHITECTURE, NOT COPYING
+============================================================
+
+Reference:
+https://wolfcarpenters.com/
+
+Study the reference for broad information architecture and interaction patterns. Its observed structure includes:
+- Home
+- About
+- Services navigation and service catalogue
+- Individual service detail content
+- Blog
+- Contact / estimate request
+- Hero and prominent quote action
+- Service cards
+- Portfolio / project gallery
+- Before-and-after project presentation
+- Company values and reasons-to-choose-us content
+- Trust and testimonial sections
+- Repeated quote calls to action
+- Footer navigation
+
+Reference service themes include general contracting, commercial services, home remodeling, custom carpentry, built-in cabinets, bathroom remodeling, metal framing, structural framing, kitchen remodeling, deck installation, stairs, tile installation, interior painting, exterior painting, drywall, drop ceilings, doors, windows, carpet, hardwood flooring, additions, and siding.
+
+Use these categories as a starting point for a proposed catalogue, but mark services as owner-confirmation items. Do not publish an unconfirmed service as a verified offering. The site can be built with draft content data and a central visibility setting so the owner can enable only services actually provided.
+
+Improve the reference experience with:
+- More useful service discovery and filters
+- Better dedicated service page layouts
+- A refined, accessible estimate journey
+- Project detail pages and a filterable portfolio
+- Before/after comparison interaction with keyboard support
+- Clear project process and expectations
+- Service-specific FAQs
+- Better mobile navigation and sticky actions
+- Stronger accessibility and performance
+- More coherent glass styling with readable content surfaces
+- Helpful empty states and honest content placeholders
+- SEO-ready metadata and structured data only where facts are verified
+
+============================================================
+4. VISUAL DIRECTION: PREMIUM BLUE GLASS, 2026
+============================================================
+
+Create a distinctive, modern 2026 visual identity:
+- Primary palette: deep navy, midnight blue, royal blue, cool blue, light blue, icy blue, white.
+- All-glass visual language: translucent panels, layered glass surfaces, soft blur, subtle edge highlights, refined reflections, and depth.
+- Use glass with restraint. Text and essential controls must remain readable. Avoid making every paragraph translucent.
+- Premium, confident, crafted, architectural, modern, and welcoming.
+- Strong visual hierarchy, spacious layouts, generous whitespace, editorial typography, and high-quality composition.
+- Avoid generic template appearance, excessive gradients, random floating blobs, clutter, neon overload, and unnecessary animation.
+- Do not use emoji as icons.
+
+Suggested starting design tokens (adjust with visual judgment):
+--color-ink: #07152E
+--color-navy: #081B3A
+--color-deep-blue: #0B2D62
+--color-blue: #1769D2
+--color-bright-blue: #3D8BFF
+--color-sky: #83C5FF
+--color-ice: #D9EEFF
+--color-white: #FFFFFF
+--color-muted: #64748B
+--glass-fill: rgba(255,255,255,0.12)
+--glass-fill-strong: rgba(255,255,255,0.20)
+--glass-border: rgba(255,255,255,0.28)
+--glass-shadow: 0 18px 55px rgba(4,20,48,0.18)
+
+Create both dark/deep-blue hero surfaces and light icy-blue content surfaces. Ensure contrast and readable typography in every section.
+
+Modern CSS expectations:
+- CSS custom properties/design tokens
+- Fluid typography using clamp()
+- Responsive grid and flex layouts
+- Container-aware components where appropriate, with robust fallbacks
+- backdrop-filter with non-blurred fallback
+- Layered gradients and subtle highlights
+- Refined shadows and border treatments
+- Modern selectors only when supported by the project browser target
+- Logical properties where useful
+- Consistent focus-visible states
+- Reduced-motion support
+- Responsive image sizing and aspect ratios
+- Avoid layout shift
+- Avoid huge global selectors and CSS duplication
+- Organize styles by design system, component, and page where appropriate
+
+Motion:
+- Use restrained transitions and small purposeful motion.
+- Respect prefers-reduced-motion.
+- No scroll hijacking, forced animation, or essential information revealed only by animation.
+- Ensure controls remain usable without motion.
+
+============================================================
+5. IMAGE AND MEDIA POLICY
+============================================================
+
+The user supplies or generates all real project and business images.
+
+Do not:
+- Generate images
+- Search for or download stock photos
+- Copy images from Wolf Carpenters
+- Hotlink competitor images
+- Hotlink remote image assets
+- Invent photographs of completed projects
+- Use an image that falsely implies a real project, employee, location, or customer
+
+Do:
+- Build elegant image placeholders with correct aspect ratios.
+- Use CSS treatments, neutral placeholder surfaces, and optional locally created decorative shapes.
+- Create an image manifest documenting each required image, intended route, aspect ratio, subject, and suggested filename.
+- Use clear local paths such as /images/hero/carpentry-hero.webp and /images/projects/project-01.webp.
+- Add graceful fallback UI if an image is missing.
+- Use meaningful alt text only when the actual image is supplied and its content is known. For placeholders use empty alt for decorative images or clearly mark the placeholder in development.
+- Do not use a fake before/after pair. Build the comparison component and populate it only after the owner supplies real paired images and captions.
+
+============================================================
+6. ICON POLICY AND ALL APPROVED ICON SOURCE URLS
+============================================================
+
+Preferred icon source: Iconify. Select icons by meaning, not decoration.
+
+Include all eight approved source URLs in the project documentation and build notes:
+
+1. Iconify â€” https://iconify.design
+2. Lucide â€” https://lucide.dev/icons/
+3. Tabler Icons â€” https://tabler.io/icons
+4. Heroicons â€” https://heroicons.com
+5. SVG Repo â€” https://www.svgrepo.com
+6. Phosphor Icons â€” https://phosphoricons.com
+7. Bootstrap Icons â€” https://icons.getbootstrap.com/
+8. Google Material Symbols â€” https://fonts.google.com/icons
+
+Implementation rules:
+- Prefer Iconify for discovery.
+- Select clear, semantically correct icons for carpentry, construction, tools, services, navigation, contact, and interface actions.
+- Store SVG markup locally or inline it in the source project.
+- Do not hotlink third-party icon files at runtime.
+- Create a central typed icon registry/component so icon usage is consistent.
+- Use stroke widths, sizes, and viewBox values consistently.
+- Add accessible labels for icon-only controls.
+- Decorative SVGs must be hidden from assistive technology.
+- Do not use emoji as substitutes for icons.
+- Do not use a hammer or saw icon for unrelated actions merely because the business is carpentry.
+- Ensure SVGs are sanitized and do not include scripts, event handlers, or unsafe external references.
+- Record icon names/source in a small icon manifest or comments.
+
+============================================================
+7. SITE MAP AND ROUTE ARCHITECTURE
+============================================================
+
+Build the following full multi-page architecture. Use React Router only if it is already installed. If not, implement a simple typed route solution using the existing project dependencies without installing packages. All routes must work on direct refresh within the available Vite frontend setup; document any hosting rewrite requirement.
+
+CORE PAGES
+1. /
+   Home
+2. /about
+   About Excellent Carpenters
+3. /services
+   Services overview
+4. /projects
+   Project portfolio
+5. /process
+   Our process
+6. /faqs
+   General FAQs
+7. /blog
+   Blog / insights listing
+8. /contact
+   Contact
+9. /request-estimate
+   Request an estimate
+10. /privacy
+    Privacy policy template requiring owner/legal review
+11. /terms
+    Terms template requiring owner/legal review
+12. *
+    Custom 404 page
+
+SERVICE OVERVIEW AND SERVICE DETAIL PAGES
+Create a complete service catalogue with individual detail routes and reusable page templates. Proposed categories based on the reference:
+1. /services/general-contracting
+2. /services/commercial-services
+3. /services/home-remodeling
+4. /services/custom-carpentry
+5. /services/built-in-cabinets
+6. /services/bathroom-remodeling
+7. /services/metal-framing
+8. /services/structural-framing
+9. /services/kitchen-remodeling
+10. /services/deck-installation
+11. /services/stairs
+12. /services/tile-installation
+13. /services/interior-painting
+14. /services/exterior-painting
+15. /services/drywall-installation
+16. /services/drop-ceiling-installation
+17. /services/door-installation
+18. /services/window-installation
+19. /services/carpet-installation
+20. /services/hardwood-flooring
+21. /services/home-additions
+22. /services/siding
+
+Every proposed service must be configurable as draft/hidden until confirmed by the owner. Never imply that all 22 are definitely offered. The service overview should only show enabled services. In development, clearly identify unconfirmed entries.
+
+PROJECT DETAIL TEMPLATE
+- /projects/[project-slug]
+Create at least a reusable project detail template with:
+- Project title
+- Category
+- Location field only if supplied
+- Project summary
+- Scope of work
+- Materials/finishes only if supplied
+- Gallery
+- Before/after area only when real paired images exist
+- Related services
+- Quote CTA
+Do not publish sample project facts or fictional customer names. Provide an empty-state or draft content state until owner content exists.
+
+BLOG DETAIL TEMPLATE
+- /blog/[article-slug]
+Build listing and article templates with categories, date, author field, reading time, share links, related articles, and SEO metadata. Do not invent published articles, author identities, or dates. Seed draft placeholders only and keep unpublished entries out of public listing.
+
+============================================================
+8. GLOBAL HEADER, NAVIGATION, FOOTER
+============================================================
+
+Desktop header:
+- Excellent Carpenters wordmark text treatment (do not invent a logo graphic).
+- Home
+- About
+- Services with accessible mega menu
+- Projects
+- Process
+- Blog
+- Contact
+- Prominent Request an Estimate CTA
+- Phone action using tel:+18253942382
+
+Mega menu:
+- Group enabled services into sensible groups.
+- Include a View All Services link.
+- Use a refined glass panel, clear headings, keyboard navigation, escape-to-close, and sensible focus behavior.
+- Do not list hidden/unconfirmed services in the public mega menu.
+
+Mobile navigation:
+- Compact glass header with brand and menu control.
+- Accessible mobile drawer or panel.
+- Prevent background scrolling only while drawer is open and restore state on close.
+- Close on navigation and Escape.
+- Ensure touch targets are comfortably sized.
+
+Mobile bottom glass dock:
+Five actions in this exact order:
+1. Get a Quote
+2. Call
+3. Home
+4. Services
+5. WhatsApp
+
+Home is the center action. The WhatsApp action must open:
+https://wa.me/2348071038973
+The call action must use:
+tel:+18253942382
+Get a Quote opens /request-estimate.
+Services opens /services.
+Do not show the dock in a way that obscures page content, form fields, cookie/privacy controls, or browser UI. Add bottom safe-area padding.
+
+Footer:
+- Excellent Carpenters brand name
+- Short, factual brand statement without unsupported claims
+- Main navigation
+- Enabled service links
+- Contact phone and WhatsApp
+- Email/address/social fields only when confirmed
+- Privacy and terms links
+- Copyright year generated dynamically
+- No fake social icons or dead links
+
+============================================================
+9. HOMEPAGE CONTENT AND SECTION ORDER
+============================================================
+
+Build a high-impact homepage with a strong first impression.
+
+Suggested section sequence:
+1. Premium glass header.
+2. Hero:
+   - Clear headline about carpentry/construction services, phrased carefully.
+   - Concise supporting text without unsupported geographic or performance claims.
+   - Primary CTA: Request an Estimate.
+   - Secondary CTA: Explore Services.
+   - Phone/WhatsApp quick action.
+   - Large image placeholder with a premium blue overlay.
+3. Service highlights:
+   - Show only owner-approved/enabled services.
+   - Clear service names, concise descriptions, meaningful SVG icons.
+4. About preview:
+   - Company introduction placeholder awaiting owner-approved story.
+   - CTA to About.
+5. Selected projects:
+   - Real owner-supplied project images and details only.
+   - If none exist, show a refined portfolio-coming-soon state rather than fictional work.
+6. Why choose Excellent Carpenters:
+   - Use configurable value statements such as workmanship, communication, planning, and attention to detail only after owner approval.
+   - Avoid unverifiable superlatives and claims.
+7. Process preview:
+   - Enquiry
+   - Project discussion
+   - Scope and estimate
+   - Scheduling
+   - Work and handover
+   Present as a proposed process for owner confirmation.
+8. Before-and-after feature:
+   - Component must be functional and accessible.
+   - Do not display until real paired images are provided.
+9. Testimonials/reviews:
+   - Hide section until authentic, permissioned testimonials and attribution are supplied.
+10. FAQ preview.
+11. Strong final estimate CTA.
+12. Full footer.
+
+Do not add fake statistics, counters, review stars, client logos, badges, awards, or claims to fill empty space.
+
+============================================================
+10. ABOUT PAGE
+============================================================
+
+Create a premium About page containing:
+- Hero and introduction
+- Company story area
+- Mission and values
+- Approach to craftsmanship
+- Quality and communication approach
+- Team section only when real team details/photos are provided
+- Project highlights only when real projects are supplied
+- CTA to services and estimate
+
+Keep the story content in a central editable data file. Use neutral, clearly labelled draft copy where business-specific facts are missing. Add owner review items to track.txt.
+
+============================================================
+11. SERVICE PAGES
+============================================================
+
+Every enabled service page must contain:
+- Unique page title and meta description
+- Service-specific hero
+- Short introduction
+- What the service may include
+- Typical project considerations
+- Planning and preparation section
+- Materials/finish section only if supported by owner facts
+- Process steps
+- Relevant FAQs
+- Related enabled services
+- Project imagery placeholders
+- Request estimate CTA
+- Phone and WhatsApp contact links
+
+Do not duplicate identical filler paragraphs across 22 pages. Write distinct, useful, cautious draft content for each category. Clearly label all service details as owner-review content until confirmed. Do not state technical compliance, building code guarantees, structural engineering capability, permit handling, or licensing unless the owner confirms those capabilities.
+
+============================================================
+12. SERVICE CATALOGUE GROUPING
+============================================================
+
+Suggested groups:
+A. Carpentry and installation
+- Custom Carpentry
+- Built-in Cabinets
+- Stairs
+- Door Installation
+- Window Installation
+
+B. Renovation and interiors
+- Home Remodeling
+- Kitchen Remodeling
+- Bathroom Remodeling
+- Tile Installation
+- Interior Painting
+- Drywall Installation
+- Drop Ceiling Installation
+- Carpet Installation
+- Hardwood Flooring
+
+C. Construction and structural
+- General Contracting
+- Commercial Services
+- Metal Framing
+- Structural Framing
+- Home Additions
+- Siding
+
+D. Outdoor
+- Deck Installation
+- Exterior Painting
+
+These are proposed navigation groups only. The owner must confirm which services are offered.
+
+============================================================
+13. PROJECTS AND GALLERY
+============================================================
+
+Create a useful project portfolio:
+- Responsive grid with refined image ratios
+- Category filters
+- Search/filter interaction if useful
+- Accessible filter controls
+- Project cards with title, category, short description, and detail link
+- Empty state if no real project content is supplied
+- Project detail route template
+- Optional gallery lightbox with keyboard close and focus management
+- Avoid layout shifts and lazy-load below-the-fold images
+
+Do not fabricate projects, locations, clients, budgets, materials, timelines, or results.
+
+Before/after slider:
+- Use real paired images only.
+- Provide a keyboard-accessible range input.
+- Add accessible labels.
+- Include a non-interactive side-by-side fallback for reduced-motion or assistive technology if necessary.
+- Do not imply that two unrelated photos are a before/after pair.
+
+============================================================
+14. ESTIMATE REQUEST JOURNEY
+============================================================
+
+Create a polished, multi-step estimate request experience inspired by the reference but improved for clarity and accessibility.
+
+Suggested steps:
+1. Project type
+2. Project details
+3. Timing
+4. Contact details
+5. Review and handoff
+
+Fields:
+- Service/project type (only enabled services plus Other)
+- Project description
+- Project timing: ASAP, within 1â€“3 months, within 3â€“6 months, flexible/exploring
+- Name
+- Phone
+- Email (optional unless owner wants it required)
+- Project address/location (optional; do not store)
+- Preferred contact method
+- Consent checkbox for the requested contact
+
+Rules:
+- Do not invent a company email.
+- No backend is available.
+- Do not claim the form was submitted to a server.
+- Implement honest client-side validation.
+- On final submission, prepare a mailto handoff only if the owner confirms a valid business email address. If no email is configured, show a clear instruction to contact by phone or WhatsApp and allow the user to copy the enquiry summary.
+- WhatsApp prefilled message may be offered using the verified WhatsApp link. Encode message content safely with encodeURIComponent.
+- Explain that opening WhatsApp transfers the user to WhatsApp and the user must press Send.
+- Provide a review screen before handoff.
+- Preserve user-entered data while moving between steps.
+- Allow previous/next navigation.
+- Show progress and current step to assistive technology.
+- Avoid losing data on validation errors.
+- Do not store sensitive personal details in localStorage or analytics.
+- Do not upload files because no backend exists. If a file upload UI is shown, clearly state it is a local preview only and do not claim the file was delivered. Prefer omitting upload until a real integration exists.
+
+Contact page should include:
+- Phone
+- WhatsApp
+- Estimate CTA
+- Contact form or enquiry handoff
+- Address/email/social sections only when confirmed
+- Map only if a verified business address is provided
+
+============================================================
+15. CONTACT AND WHATSAPP DETAILS
+============================================================
+
+Phone:
++1 825-394-2382
+tel:+18253942382
+
+WhatsApp:
++1 825-394-2382
+https://wa.me/2348071038973
+
+Use these consistently in:
+- Header
+- Footer
+- Contact page
+- Estimate page
+- Mobile dock
+- Relevant service page CTAs
+
+Use one central config object. Do not hardcode slightly different number formats in many files.
+
+WhatsApp CTA labels should be clear, e.g. "Chat on WhatsApp". Do not pre-populate personal information into a WhatsApp message without user action. For an estimate handoff, only include details the user has explicitly entered and reviewed.
+
+============================================================
+16. PROCESS PAGE
+============================================================
+
+Create a detailed process page with a clear, reassuring sequence:
+1. Initial enquiry
+2. Project discussion
+3. Scope definition
+4. Estimate and planning
+5. Scheduling and preparation
+6. Work phase
+7. Review and handover
+
+Treat this as a proposed workflow until the owner confirms it. Avoid claims about exact response times, deposits, guarantees, or schedule commitments.
+
+Include:
+- What the customer can prepare
+- What information helps produce an accurate estimate
+- How changes/questions are handled (draft until confirmed)
+- CTA to request an estimate
+
+============================================================
+17. FAQ ARCHITECTURE
+============================================================
+
+Create:
+- General FAQ page
+- Service-specific FAQ sections on each enabled service page
+- Accessible accordion interactions
+- Proper button semantics, aria-expanded and aria-controls
+- Keyboard support
+- Search/filter only if it adds real value
+
+Draft questions may cover:
+- What information should I provide for an estimate?
+- Can I discuss more than one service?
+- How should I prepare for a project discussion?
+- Can I share photos of the project?
+- How are project schedules discussed?
+- Which areas do you serve?
+Answers that depend on business policy must remain owner-review placeholders. Do not invent service area, payment rules, deposits, warranty, response time, or emergency policy.
+
+============================================================
+18. BLOG / INSIGHTS
+============================================================
+
+Build:
+- Blog listing
+- Category filters
+- Article detail template
+- Related content
+- Share links
+- Read-time display
+- Accessible typography
+- SEO metadata
+
+Do not create fake published articles, author identities, or publication dates. Use unpublished draft records or empty state until content is approved. Suggested future topics can be included in an editorial planning file but not published as factual company advice without review.
+
+============================================================
+19. SEO, STRUCTURED DATA, AND SHARING
+============================================================
+
+Implement:
+- Unique title and meta description per route
+- Canonical URL configuration placeholder
+- Open Graph and social sharing metadata
+- Descriptive headings with logical hierarchy
+- Semantic HTML
+- Clean URL slugs
+- Internal links
+- Breadcrumbs on detail pages
+- Sitemap and robots guidance/documentation
+- Descriptive image alt text when images are supplied
+- Avoid keyword stuffing
+- Avoid fake location keywords
+
+Structured data:
+- Use LocalBusiness/GeneralContractor schema only when the business category, business contact, and location facts are verified.
+- Use the confirmed business name and phone.
+- Do not invent address, opening hours, geo coordinates, price range, review rating, review count, or social profile URLs.
+- Do not add AggregateRating or Review schema without authentic eligible review content.
+- Do not publish placeholder schema values.
+
+============================================================
+20. ACCESSIBILITY REQUIREMENTS
+============================================================
+
+Aim for WCAG 2.2 AA:
+- Semantic landmarks
+- Logical heading order
+- Keyboard-accessible navigation and mega menu
+- Visible focus indicators
+- Sufficient text and control contrast
+- Proper form labels and error descriptions
+- Accessible validation summaries
+- Dialog/lightbox focus management
+- Escape-to-close where appropriate
+- Accessible accordion controls
+- Accessible slider controls
+- Reduced motion
+- Touch target sizing
+- No color-only information
+- Descriptive link text
+- Screen-reader labels for icon-only controls
+- Skip-to-content link
+- Avoid focus traps except in true modal dialogs
+
+Test all interactions using keyboard only.
+
+============================================================
+21. RESPONSIVE DESIGN
+============================================================
+
+Design and test at:
+- 320px small mobile
+- 375px mobile
+- 430px large mobile
+- 768px tablet
+- 1024px small desktop
+- 1280px desktop
+- 1440px wide desktop
+- 1920px large display
+
+Requirements:
+- No horizontal overflow.
+- No clipped text or controls.
+- Cards reflow cleanly.
+- Header and mega menu adapt.
+- Mobile drawer is usable.
+- Bottom dock does not obscure content.
+- Forms are easy to complete on mobile.
+- Images use responsive sizing and stable aspect ratios.
+- Glass panels remain readable at all sizes.
+
+============================================================
+22. PERFORMANCE AND CODE QUALITY
+============================================================
+
+- Keep components focused and reusable.
+- Use typed data models.
+- Avoid `any` unless there is a documented reason.
+- Avoid unnecessary dependencies.
+- Avoid large monolithic components.
+- Avoid duplicated content structures.
+- Lazy-load non-critical images and route modules where practical.
+- Use local assets only.
+- Avoid expensive blur layers on every element.
+- Avoid excessive animation.
+- Prevent layout shift.
+- Keep console clean.
+- Remove unused imports and dead code.
+- Add useful error and empty states.
+- Use stable keys for mapped elements.
+- Keep form state predictable.
+- Ensure buttons have correct types.
+- Use `rel="noopener noreferrer"` for external links opened in new tabs.
+
+============================================================
+23. SUGGESTED COMPONENT ARCHITECTURE
+============================================================
+
+Adapt names to the existing project, but maintain clear separation.
+
+src/
+  app/
+    App.tsx
+    routes.tsx (if routing package exists)
+  components/
+    layout/
+      SiteHeader.tsx
+      DesktopNavigation.tsx
+      ServicesMegaMenu.tsx
+      MobileNavigation.tsx
+      MobileActionDock.tsx
+      SiteFooter.tsx
+      PageShell.tsx
+      Breadcrumbs.tsx
+    ui/
+      Button.tsx
+      GlassPanel.tsx
+      SectionHeading.tsx
+      Icon.tsx
+      Accordion.tsx
+      Modal.tsx
+      EmptyState.tsx
+      FormField.tsx
+    cards/
+      ServiceCard.tsx
+      ProjectCard.tsx
+      ArticleCard.tsx
+    project/
+      ProjectGallery.tsx
+      BeforeAfterSlider.tsx
+    forms/
+      EstimateWizard.tsx
+      EstimateStep*.tsx
+  pages/
+    HomePage.tsx
+    AboutPage.tsx
+    ServicesPage.tsx
+    ServiceDetailPage.tsx
+    ProjectsPage.tsx
+    ProjectDetailPage.tsx
+    ProcessPage.tsx
+    FAQsPage.tsx
+    BlogPage.tsx
+    BlogArticlePage.tsx
+    ContactPage.tsx
+    RequestEstimatePage.tsx
+    PrivacyPage.tsx
+    TermsPage.tsx
+    NotFoundPage.tsx
+  config/
+    business.ts
+    navigation.ts
+    services.ts
+  data/
+    projects.ts
+    faqs.ts
+    articles.ts
+  hooks/
+  styles/
+    tokens.css
+    global.css
+    layout.css
+    components.css
+    pages.css
+  assets/
+    icons/
+    images/
+  utils/
+    contactLinks.ts
+    validation.ts
+    seo.ts
+
+This is a suggested architecture, not a requirement to create empty files. Every created file must be used. Keep the actual project structure coherent.
+
+============================================================
+24. CENTRAL CONFIGURATION
+============================================================
+
+Create one typed business config:
+- business name: Excellent Carpenters
+- phone display: +1 825-394-2382
+- phone href: tel:+18253942382
+- WhatsApp display: +1 825-394-2382
+- WhatsApp href: https://wa.me/2348071038973
+- email: info@v64digital.com
+- address: empty/unconfigured
+- service areas: empty/unconfigured
+- social links: empty/unconfigured
+- opening hours: empty/unconfigured
+
+Create service data with:
+- slug
+- title
+- short description
+- full description
+- icon key
+- category
+- enabled boolean
+- ownerConfirmed boolean
+- SEO title
+- SEO description
+- FAQs
+- related service slugs
+
+Only show entries where enabled and ownerConfirmed are both true in public navigation and service listing. Keep draft data accessible to development/owner review.
+
+============================================================
+25. LEGAL AND PRIVACY CONTENT
+============================================================
+
+Create privacy and terms page templates with clear owner/legal review markers. Do not claim legal compliance. Do not invent:
+- Registered legal entity
+- Business registration number
+- Jurisdiction
+- Mailing address
+- Data controller details
+- Retention periods
+- Third-party processors
+- Cookie analytics tools
+- Payment processors
+- Legal warranties or contractual terms
+
+Because the website is frontend-only, avoid collecting or transmitting data unless a real service is configured. If the estimate flow creates a local handoff, explain exactly what happens.
+
+============================================================
+26. QUALITY ASSURANCE CHECKLIST
+============================================================
+
+Before declaring completion:
+- Run the existing project build script if available.
+- Run existing lint/type-check scripts if available.
+- Do not install missing packages.
+- Fix TypeScript errors.
+- Fix console errors and warnings.
+- Verify every route.
+- Verify direct route loading and refresh behavior.
+- Verify all internal links.
+- Verify phone links.
+- Verify WhatsApp links.
+- Verify no fake email links.
+- Verify hidden/unconfirmed services do not appear publicly.
+- Verify mobile dock order exactly: Get a Quote, Call, Home, Services, WhatsApp.
+- Verify Home is the center dock action.
+- Verify menu keyboard behavior.
+- Verify estimate wizard validation and back/next flow.
+- Verify honest form handoff and no fake success.
+- Verify image placeholders and missing-image fallbacks.
+- Verify responsive layouts at the target widths.
+- Verify keyboard-only navigation.
+- Verify reduced-motion behavior.
+- Verify no horizontal overflow.
+- Verify privacy and terms are clearly marked for owner/legal review.
+- Verify no copied competitor assets or text.
+- Verify no fabricated statistics, testimonials, certifications, service areas, or claims.
+
+Create a concise implementation report listing:
+- Routes completed
+- Components created
+- Interactions tested
+- Build/lint/type-check results
+- Owner details still required
+- Any limitations
+
+============================================================
+27. OWNER CONFIRMATION ITEMS
+============================================================
+
+Business email is configured as info@v64digital.com. The following items must remain visibly unconfigured until the owner provides them:
+1. Physical business address
+2. Cities/regions served
+3. Social media profile URLs
+4. Opening hours
+5. Confirmed service catalogue
+6. Business story and founding details
+7. Team names and photographs
+8. Verified project photos and project descriptions
+9. Authentic testimonials/reviews and permission to publish
+10. Licenses, certifications, insurance, memberships, awards (if any)
+11. Warranty/guarantee policy
+12. Estimate and payment process
+13. Response-time expectations
+14. Privacy/legal business details
+15. Whether file uploads or a backend form integration will be added later
+
+Do not block the build on these details. Build the architecture and mark content as awaiting confirmation.
+
+============================================================
+28. FINAL DELIVERY INSTRUCTIONS TO THE CODING AI
+============================================================
+
+Complete the frontend website in the existing Vite React + TypeScript project.
+
+Priorities, in order:
+1. Correct technical setup and preserve dependencies.
+2. Complete route architecture.
+3. Excellent responsive blue glass design system.
+4. Accessible global navigation and mobile dock.
+5. Home, About, Services, service details, Projects, Process, FAQs, Blog, Contact, Estimate, Privacy, Terms, and 404 pages.
+6. Central verified contact configuration.
+7. Reusable components and typed content data.
+8. Honest estimate handoff with no fake backend.
+9. SEO and accessibility.
+10. Thorough QA and implementation report.
+
+Do not merely describe what should be built. Build it.
+
+Do not run package installation commands.
+Do not modify node_modules.
+Do not invent missing business facts.
+Do not copy Wolf Carpenters content or identity.
+Do not generate or download images.
+Do not omit the icon source URLs.
+Do not omit mobile behavior.
+Do not omit the project tracker.
+
+The finished website must feel like a premium, contemporary 2026 carpentry and construction brand: confident, refined, practical, polished, accessible, fast, and trustworthy.
